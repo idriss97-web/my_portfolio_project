@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+=======
+ @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+>>>>>>> 5401964 (last changes on projects sections)
 
 :root {
   --text-ink         : #14161C;
@@ -12,7 +16,11 @@
   --nodejs           : #44883E;
 
 
+<<<<<<< HEAD
   --jetbrainFont: "JetBrains Mono", monospace;
+=======
+  --jetbrainFont: "JetBrains Mono", monospace
+>>>>>>> 5401964 (last changes on projects sections)
 }
 
 * {
