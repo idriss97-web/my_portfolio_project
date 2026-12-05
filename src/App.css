@@ -373,6 +373,13 @@ li {
 .project-body {
   padding: 20px;
 }
+.project-body a{
+   text-decoration: none;
+   padding-inline: 16px 16px;
+   margin: 12px 12px 10px 10px;
+   background-color: var(--Slate-text-border);
+   color: #146B74;
+}
 
 .stack-row {
   margin-top: 14px;
