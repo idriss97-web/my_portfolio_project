@@ -375,10 +375,10 @@ li {
 }
 .project-body a{
    text-decoration: none;
-   padding-inline: 16px 16px;
-   margin: 12px 12px 10px 10px;
-   background-color: var(--Slate-text-border);
-   color: #146B74;
+   padding:10px 12px;
+   margin: 10px auto;
+   border:1px solid var(--Slate-text-border);
+   color:var(--text-ink);
 }
 
 .stack-row {
