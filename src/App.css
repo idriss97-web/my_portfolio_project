@@ -375,10 +375,8 @@ li {
 }
 .project-body a{
    text-decoration: none;
-   padding:8px 6px;
-   border-radius: 15px;
-   margin: 10px auto;
-   border:1px solid var(--Slate-text-border);
+   padding:8px 8px;
+   margin: 10px 12px;
    color:#146B74;
    font-family: var(--jetbrainFont);
    font-weight: 600;

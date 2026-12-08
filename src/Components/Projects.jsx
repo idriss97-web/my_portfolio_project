@@ -18,7 +18,7 @@ const Projects = () => {
                             <span className="stack-pill">Laravel</span>
                             <span className="stack-pill">MySQL</span>
                         </div>
-                     <a href="https://www.mmte.temesa.go.tz">mmte</a>
+                     <a href="https://www.mmte.temesa.go.tz">mmte ➡️</a>
                     </div>
                 </div>
                 <div className="project-card">
@@ -32,7 +32,7 @@ const Projects = () => {
                             <span className="stack-pill">MySQL</span>
                             <span className="stack-pill">Tailwind</span>
                         </div>
-                         <a href="https://www.bizaa.co.tz">Bizaa</a>
+                         <a href="https://www.bizaa.co.tz">Bizaa ➡️</a>
                     </div>
                 </div>
                  <div className="project-card">
