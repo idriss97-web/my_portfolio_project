@@ -375,10 +375,13 @@ li {
 }
 .project-body a{
    text-decoration: none;
-   padding:10px 12px;
+   padding:8px 6px;
+   border-radius: 15px;
    margin: 10px auto;
    border:1px solid var(--Slate-text-border);
-   color:var(--text-ink);
+   color:#146B74;
+   font-family: var(--jetbrainFont);
+   font-weight: 600;
 }
 
 .stack-row {
