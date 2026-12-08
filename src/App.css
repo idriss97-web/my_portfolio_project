@@ -375,8 +375,8 @@ li {
 }
 .project-body a{
    text-decoration: none;
-   padding:8px 8px;
-   margin: 10px 12px;
+   padding:8px 10px;
+   margin-top: 15px;
    color:#146B74;
    font-family: var(--jetbrainFont);
    font-weight: 600;
