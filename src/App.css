@@ -456,7 +456,7 @@ footer {
 
 form input {
   width        : 420px;
-  height       : 50px;
+  height       : 60px;
   margin       : 10px 20px 10px;
   border       : 1px solid var(--Slate-text-border);
   border-radius: 8px;
